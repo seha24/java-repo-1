@@ -1,4 +1,3 @@
-package PACKAGE_NAME;
+class Car {
 
-public class Car {
 }
