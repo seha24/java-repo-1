@@ -7,16 +7,13 @@ public class Employee {
 
 
     public Employee(){
+        this("Anakin","Skywalker",(byte) 28,'M');
         System.out.println("default constructor - creating new Employee object...");
-        this.firstName = "Charlotte";
-        this.lastName = "Linlin";
-        this.gender ='F';
-        this.age = 65;
     }
 
 
     public Employee(String firstName, String lastName, byte age, char gender){
-        System.out.println("creating new Employee object...");
+        System.out.println("custom constructor - creating new Employee object...");
         this.firstName = firstName;
         this.lastName = lastName;
         this.gender = gender;
