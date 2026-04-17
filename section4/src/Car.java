@@ -5,10 +5,18 @@ public class Car {
     char horsePower;
 
     static final byte NUM_OF_WHEELS = 4;
+    static  byte numOfEngines;
 
-
+    // instance initialization block
     {
-        System.out.println("Instance Initialization Block - creating a Car object...");
+        System.out.println("instance block of Car class executed! - new Car object being created...");
+    }
+
+
+    // static initialization block
+    static {
+        numOfEngines = 1;
+        System.out.println("static block of Car class executed!");
     }
 
 
