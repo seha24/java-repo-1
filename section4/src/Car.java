@@ -6,12 +6,21 @@ public class Car {
 
 
     {
-        this.model = "Ford Mustang";
-        this.color = "Blue";
-        this.horsePower = 315;
-
-        System.out.println("creating a Car object...");
+        System.out.println("Instance Initialization Block - creating a Car object...");
     }
+
+
+    public Car(){
+
+    }
+
+    public Car(String model,String color,char horsePower){
+        this.model= "Ford Mustang";
+        this.color= "Blue";
+        this.horsePower= 315;
+    }
+
+
 
 
     public void startCar()
