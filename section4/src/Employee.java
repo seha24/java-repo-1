@@ -5,12 +5,13 @@ public class Employee {
     char gender;
     byte age;
 
+    static String employerName = "Amazon";
+
 
     public Employee(){
         this("Anakin","Skywalker",(byte) 28,'M');
         System.out.println("default constructor - creating new Employee object...");
     }
-
 
     public Employee(String firstName, String lastName, byte age, char gender){
         System.out.println("custom constructor - creating new Employee object...");
@@ -23,7 +24,6 @@ public class Employee {
     public byte getAge(){
         return age;
     }
-
     public char getGender(){
         return gender;
     }

@@ -4,6 +4,8 @@ public class Car {
     String color;
     char horsePower;
 
+    static byte numOfWheels = 4;
+
 
     {
         System.out.println("Instance Initialization Block - creating a Car object...");
