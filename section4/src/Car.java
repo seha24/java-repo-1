@@ -4,7 +4,7 @@ public class Car {
     String color;
     char horsePower;
 
-    static byte numOfWheels = 4;
+    static final byte NUM_OF_WHEELS = 4;
 
 
     {

@@ -5,7 +5,7 @@ public class Employee {
     char gender;
     byte age;
 
-    static String employerName = "Amazon";
+    static final String EMPLOYER_NAME = "Amazon";
 
 
     public Employee(){

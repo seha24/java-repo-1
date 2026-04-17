@@ -5,7 +5,7 @@ public class CarMain {
         Car car1 = new Car();
         Car car2 = new Car();
 
-        System.out.println(Car.numOfWheels);
+        System.out.println(Car.NUM_OF_WHEELS);
 
     }
 }
