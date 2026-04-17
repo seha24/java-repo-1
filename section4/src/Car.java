@@ -4,6 +4,16 @@ public class Car {
     String color;
     char horsePower;
 
+
+    {
+        this.model = "Ford Mustang";
+        this.color = "Blue";
+        this.horsePower = 315;
+
+        System.out.println("creating a Car object...");
+    }
+
+
     public void startCar()
     {
         System.out.println("Vehicle started!");
