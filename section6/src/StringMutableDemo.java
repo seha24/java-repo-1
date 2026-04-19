@@ -52,7 +52,7 @@ public class StringMutableDemo {
         String newString2 = stringBuffer1.toString();
 
 
-        
+
         System.out.println("------------------ method:3 ------------------");
         CharArrayWriter charArrayWriterObj = new CharArrayWriter();
         charArrayWriterObj.write("hello");
