@@ -7,9 +7,6 @@ public class SubStringDemo {
         String subString1 = originalString.substring(7);
         String subString2 = originalString.substring(12,20);
 
-
-
-
     }
 
 }
