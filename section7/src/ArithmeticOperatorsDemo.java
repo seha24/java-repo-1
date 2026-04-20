@@ -121,8 +121,6 @@ public class ArithmeticOperatorsDemo {
         System.out.println(var16);
 
 
-
-
     }
 
 
