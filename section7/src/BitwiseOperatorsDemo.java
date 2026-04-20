@@ -64,10 +64,7 @@ public class BitwiseOperatorsDemo {
 //      var21 >>= var22;
 //      var21 <<= var22;
         var21 >>>= var22;
-
-
         System.out.println(var21);
-
 
     }
 
