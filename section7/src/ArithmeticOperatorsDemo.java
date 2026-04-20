@@ -73,6 +73,17 @@ public class ArithmeticOperatorsDemo {
 
         System.out.println(var5);
 
+        System.out.println("--------------------------------");
+        int num10 = 5552;
+        num10 += 3.3;   //num10 = (int) num10 + 3.3;
+
+        int num11 = 5558;
+        num11 -= 2.3;   //num10 = (int) num10 - 2.3;
+
+        String str1 = "ARC Fives: ";
+        str1 += 5555;
+
+
 
     }
 
