@@ -83,6 +83,44 @@ public class ArithmeticOperatorsDemo {
         String str1 = "ARC Fives: ";
         str1 += 5555;
 
+        System.out.println("--------------------------------");
+        int var7 = 45;
+        int var8 = 45;
+        int var9 = 0;
+        int var10 = 0;
+
+        var9 = var7++ + 5;
+        var10 = ++var8 + 5;
+
+        System.out.println(var9);
+        System.out.println(var10);
+
+        System.out.println("--------------------------------");
+        int var11 = 9;
+        var11 = var11++;
+        System.out.println(var11);
+
+        int var12 = 9;
+        var12 = ++var12;
+        System.out.println(var12);
+
+        int var13 = 9;
+        var13 = var13++ + var13;    // => E[9 + 10:Memory] => E: 9 + 10 => 19
+        System.out.println(var13);
+
+        int var14 = 9;
+        var14 = ++var14 + var14++;  // => E[10:Memory + 10:Memory] => var14 in Memory[11] => E: 10 + 10 => 20
+        System.out.println(var14);
+
+        int var15 = 9;
+        var15 = ++var15 + ++var15;  // => E[10:Memory + 11:Memory] => var15 in Memory[11] => E: 10 + 11 => 21
+        System.out.println(var15);
+
+        int var16 = 9;
+        var16 = var16++ + var16++;  // => E[9 + 10:Memory] => var16 in Memory[11] => E: 9 + 10 => 19
+        System.out.println(var16);
+
+
 
 
     }
