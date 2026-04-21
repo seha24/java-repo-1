@@ -62,7 +62,6 @@ public class SwitchCaseDemo {
             case "Mango":
                 System.out.println("$ 4.99 charged");
                 break;
-
         }
 
     }
