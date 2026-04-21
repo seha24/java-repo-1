@@ -69,7 +69,7 @@ public class SwitchExpressionDemo {
         System.out.println(output);
     */
 
-        
+
         String fruitName = "Apple";
         System.out.println("------fruit1------");
         double price = switch (fruitName){
@@ -84,7 +84,7 @@ public class SwitchExpressionDemo {
                 yield 3.99;
             }
             case "Mango"    -> {
-                System.out.println("-------Grapes-------");
+                System.out.println("-------Mango-------");
                 System.out.println("$ 4.99 charged");
                 yield 4.99;
             }
@@ -107,7 +107,6 @@ public class SwitchExpressionDemo {
             case "Mango"    -> System.out.println("$ 4.99 charged");
             //default       -> System.out.println("Invalid expression!");
         }
-
 
     }
 }
