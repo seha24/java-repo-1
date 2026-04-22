@@ -10,9 +10,9 @@ public class MyOuterClass {
         MyInnerClass.showMyInnerClass();
     }
 
-    //private static class MyInnerClass{
+    private static class MyInnerClass{
     //public static class MyInnerClass{
-    static class MyInnerClass{
+    //static class MyInnerClass{
 
         //private void display(){
         public void display(){
