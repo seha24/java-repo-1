@@ -38,6 +38,29 @@ public class MainClass {
         //System.out.println(Math.PI);
         System.out.println(PI);
 
+        Class1 model1 = new Class1();
+        com.seha.service.Class1 service1 = new com.seha.service.Class1();
+
+        System.out.println("----------------------------------------------");
+        MyOuterClass.MyInnerClass myInnerClass = new MyOuterClass.MyInnerClass();
+        myInnerClass.display();
+
+
+        System.out.println("----------------------------------------------");
+        AccessModifiersDemo accessModifiersDemo = new AccessModifiersDemo();
+
+        accessModifiersDemo.protectedVar1 = 10;
+        accessModifiersDemo.protectedMethod();
+
+        accessModifiersDemo.publicVar1 = 10;
+        accessModifiersDemo.publicMethod();
+
+        accessModifiersDemo.defaultVar1 = 10;
+        accessModifiersDemo.defaultMethod();
+
+
+
+
     }
 
 }
