@@ -2,14 +2,12 @@ package com.seha.model;
 
 public class Person {
 
-    public String firstName;
-    public String lastName;
-    public int age;
-    public double salary;
+    private String firstName;
+    private String lastName;
+    private int age;
+    private double salary;
 
-    public Person(){
-
-    }
+    public Person(){}
 
     public Person(String firstName,
                   String lastName,
@@ -21,6 +19,31 @@ public class Person {
         this. age = age;
         this.salary = salary;
     }
+
+    public String getFirstName() {return firstName;}
+    public void setFirstName(String firstName) {this.firstName = firstName;}
+
+    public String getLastName() {
+        if(lastName == null){
+            return  "unknown last name";
+        } else {
+            return lastName;
+        }
+    }
+    public void setLastName(String lastName) {this.lastName = lastName;}
+
+    public int getAge() {return age;}
+    public void setAge(int age) {
+        if (age > 100 ) {
+            throw new RuntimeException("Invalid age details is setted!");
+        } else {
+            this.age = age;
+        }
+
+    }
+
+    public double getSalary() {return salary;}
+    public void setSalary(double salary) {this.salary = salary;}
 
 
 }

@@ -41,7 +41,7 @@ public class MainClass {
         Class1 model1 = new Class1();
         com.seha.service.Class1 service1 = new com.seha.service.Class1();
 
-        System.out.println("----------------------------------------------");
+        //System.out.println("----------------------------------------------");
         //MyOuterClass.MyInnerClass myInnerClass = new MyOuterClass.MyInnerClass();
         //myInnerClass.display();
 
@@ -59,14 +59,38 @@ public class MainClass {
         accessModifiersDemo.defaultMethod();
 
         System.out.println("----------------------------------------------");
-
+/*
         Person person1 = new Person();
         person1.firstName = "Alan";
         person1.lastName = "Wake";
         person1.age = 38;
         person1.salary = 9999.99;
+*/
 
         Person person2 = new Person("Nathan","Drake",34, 0.0);
+
+        Person person3 = new Person();
+        person3.setFirstName("Alan");
+        person3.setLastName("Wake");
+        person3.setAge(38);
+        person3.setSalary(9999.99);
+
+
+        Person person4 = new Person();
+        person4.setFirstName("Isaac");
+        person4.setLastName("Netero");
+        //person4.setAge(110);
+        person4.setAge(99);
+        person4.setSalary(0.1);
+
+        Person person5 = new Person();
+        person5.setFirstName("Beocca");
+        person5.setLastName(null);
+        person5.setAge(54);
+        person5.setSalary(50.50);
+        System.out.println(person5.getFirstName());
+        System.out.println(person5.getLastName());
+
 
 
     }
