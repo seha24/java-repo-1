@@ -7,7 +7,7 @@ public class Person {
     public static int numberOfHands = 2;
 
     public void eat(String food){
-        System.out.println("person is eating" + food);
+        System.out.println("person is eating " + food);
     }
     public void walk(){
         System.out.println("person is walking...");
