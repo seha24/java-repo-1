@@ -37,6 +37,9 @@ public class UpcastingDemo {
         AnimalUtility.animalEat(animal2);
 
 
+
     }
+
+
 
 }
