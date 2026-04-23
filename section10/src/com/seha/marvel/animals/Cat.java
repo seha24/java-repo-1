@@ -9,5 +9,9 @@ public class Cat extends Animal {
         System.out.println("cat is eating...");
     }
 
+    public void meow(){
+        System.out.println("cat is meowing...");
+    }
+
 
 }
