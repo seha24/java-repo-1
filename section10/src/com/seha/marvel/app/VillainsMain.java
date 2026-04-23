@@ -22,6 +22,10 @@ public class VillainsMain {
         Muzan muzan = new Muzan();
         muzan.fight();
 
+
+
+
+
     }
 
 }

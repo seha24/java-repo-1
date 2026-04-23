@@ -4,6 +4,7 @@ public class Person {
 
     protected String name;
     protected int age;
+    public static int numberOfHands = 2;
 
     public void eat(String food){
         System.out.println("person is eating" + food);
@@ -13,6 +14,10 @@ public class Person {
     }
     public void sleep(){
         System.out.println("person is sleeping...");
+    }
+
+    private void calcAge(int year){
+        System.out.println("calcAge instance method run...");
     }
 
 }

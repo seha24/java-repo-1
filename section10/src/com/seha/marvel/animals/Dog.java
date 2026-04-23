@@ -6,4 +6,10 @@ import com.seha.marvel.base.Animal;
 public class Dog extends Animal {
 
 
+    public void eat(){
+        System.out.println("dog is eating...");
+    }
+
+
+
 }
