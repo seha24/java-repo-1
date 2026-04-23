@@ -20,8 +20,8 @@ public class AnimalUtility {
             //((Dog) animal).bark();
             Dog dog = (Dog) animal;
             dog.bark();
-        } else if (animal instanceof Cat) {
-            Cat cat = (Cat) animal;
+        } else if (animal instanceof Cat cat) {
+            //Cat cat = (Cat) animal;
             cat.meow();
         }else{
             System.out.println("Casting failed: The actual object is not a Cat nor a Dog instance.");
