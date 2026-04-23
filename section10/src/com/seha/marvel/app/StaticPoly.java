@@ -17,7 +17,6 @@ public class StaticPoly {
         System.out.println("--------");
         ironMan1.eat(3,"cheese Berger");
 
-
     }
 
 }

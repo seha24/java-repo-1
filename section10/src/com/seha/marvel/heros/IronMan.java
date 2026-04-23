@@ -33,11 +33,9 @@ public class IronMan extends com.seha.marvel.base.Person {
     public void eat(int quantity, String food){
         System.out.println("method overloading (3)");
     }
-
-
-
-
     //----------------------------------------------
+
+
     private void callOverriddenEatMethod(){
       super.eat("rice");
 //    eat("rice");
