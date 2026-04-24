@@ -7,13 +7,20 @@ public class Vehicle {
     // composition
     Engine engine;
 
-    public int horsePower = 120;
-    public String color = "While";
-    public double turningRadius = 5.23;
+    public int horsePower;
+    public String color;
+    public double turningRadius;
     public static final int TIRES = 4;
+    public String madeFor;
 
-
-
+    //Constructor
+    public Vehicle(){
+        System.out.println("Vehicle class default constructor running...");
+        this.horsePower = 120;
+        this.color = "white";
+        this.turningRadius = 5.23;
+        this.madeFor = "road";
+    }
 
 
     public static void start(){
