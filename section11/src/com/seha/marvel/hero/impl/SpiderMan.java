@@ -1,0 +1,24 @@
+package com.seha.marvel.hero.impl;
+
+import com.seha.marvel.hero.SuperHero;
+
+public class SpiderMan implements SuperHero {
+
+
+    @Override
+    public String userPower() {
+        System.out.println("SpiderMan using his power...");
+        return "SpiderMan using his power...";
+    }
+
+    @Override
+    public String stopVillain(char charVar) {
+        if (charVar == 'y') {
+            System.out.println("SpiderMan smashed the villain!");
+            return "SpiderMan smashed the villain!";
+        } else {
+            System.out.println("SpiderMan arrested the villain!");
+            return "SpiderMan arrested the villain!";
+        }
+    }
+}
