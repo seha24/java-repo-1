@@ -2,12 +2,22 @@ package com.seha.marvel.base;
 
 public class Villain {
 
-    protected String name;
-    protected int age;
-
+    public String name;
+    public int age;
     public String power;
+    public String backStory;
 
-    protected static String backStory;
+
+    public Villain(){
+
+    }
+
+    public Villain(String name, String power, String backStory, int age) {
+        this.name = name;
+        this.power = power;
+        this.backStory = backStory;
+        this.age = age;
+    }
 
 
 

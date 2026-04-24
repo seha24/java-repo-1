@@ -14,14 +14,13 @@ public class Vehicle {
     public String madeFor;
 
     //Constructor
-    public Vehicle(){
+    public Vehicle(String madeFor){
         System.out.println("Vehicle class default constructor running...");
         this.horsePower = 120;
         this.color = "white";
         this.turningRadius = 5.23;
-        this.madeFor = "road";
+        this.madeFor = madeFor;
     }
-
 
     public static void start(){
         System.out.println("vehicle starting...");

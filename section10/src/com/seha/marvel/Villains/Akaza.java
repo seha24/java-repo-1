@@ -16,7 +16,7 @@ public class Akaza extends Muzan{
     }
 
     static void akazaMethod1(){
-        backStory = "akaza backstory begin";
+        //backStory = "akaza backstory begin";
         System.out.println("-------akazaMethod1--------");
         System.out.println("ruin muzan plan");
 

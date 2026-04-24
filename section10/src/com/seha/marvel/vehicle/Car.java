@@ -10,11 +10,9 @@ public class Car extends Vehicle {
     public boolean isAutomatic;
     public static final String TIRES = "4 tires";
 
-
     //Constructor
     public Car(){
-
-        super();
+        super("desert");
 
         System.out.println("Car class default constructor running...");
         this.horsePower = 150;
@@ -24,8 +22,6 @@ public class Car extends Vehicle {
         this.isAutomatic = true;
     }
 
-
-
     public static void start(){
         System.out.println("Car starting...");
     }
@@ -34,6 +30,5 @@ public class Car extends Vehicle {
         System.out.println("color field in the Car class: " + color);
         System.out.println("color field in the Super class Vehicle: " + super.color);
     }
-
 
 }
