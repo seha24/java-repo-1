@@ -57,7 +57,20 @@ public class VillainsMain {
         System.out.println(((Villain)kira2).backStory);
         System.out.println(((Villain)kira2).age);
 
+        System.out.println("------------------ KIRA 1 methods----------------------");
+        System.out.println(kira1.getPower());
+        kira1.writeNames();
+        System.out.println(kira1.getPower());
+        System.out.println("--------------");
+        kira1.scheme();
 
+        System.out.println();
+        System.out.println("------------------ KIRA 2 methods----------------------");
+        System.out.println(kira2.getPower());
+        kira2.writeNames();
+        System.out.println(kira2.getPower());
+        System.out.println("--------------");
+        kira2.scheme();
 
     }
 

@@ -5,6 +5,39 @@ public class Villain {
     public String name;
     public int age;
     public String power;
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public String getPower() {
+        return power;
+    }
+
+    public void setPower(String power) {
+        this.power = power;
+    }
+
+    public String getBackStory() {
+        return backStory;
+    }
+
+    public void setBackStory(String backStory) {
+        this.backStory = backStory;
+    }
+
     public String backStory;
 
 
@@ -33,7 +66,7 @@ public class Villain {
         System.out.println("villain is sleeping...");
     }
 
-    void scheme(){
+    public void scheme(){
         System.out.println("villain is scheming...");
     }
 
