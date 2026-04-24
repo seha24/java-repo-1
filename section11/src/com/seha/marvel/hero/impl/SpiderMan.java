@@ -31,5 +31,8 @@ public class SpiderMan implements SuperHero {
         return location;
     };
 
+    /*public*/ static String commonCharacteristics(){
+        return "power over 9000!, never back down";
+    }
 
 }

@@ -30,6 +30,8 @@ public class MarvelHeroDemo {
     private static void invokeSuperHero(SuperHero superHero, char charVar){
         System.out.println(superHero.userPower());
         System.out.println(superHero.stopVillain(charVar));
+
+        //System.out.println(SuperHero.commonCharacteristics());
     }
 
 

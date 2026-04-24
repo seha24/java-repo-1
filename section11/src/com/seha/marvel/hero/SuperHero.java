@@ -29,7 +29,15 @@ public interface SuperHero extends Person{
     };
 
     private String method1(){
+        System.out.println("i'm method1, my role is to prevent redundancy");
+        System.out.println("i'm a private method, i won't be inherited by the implementations classes");
+        System.out.println();
+        System.out.println("common logic shared by multiple default method is here!");
         return "";
+    }
+
+    static String commonCharacteristics(){
+        return "power over 9000!, never back down";
     }
 
 
