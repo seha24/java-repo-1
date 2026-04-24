@@ -21,4 +21,15 @@ public class SpiderMan implements SuperHero {
             return "SpiderMan arrested the villain!";
         }
     }
+
+    @Override
+    public String trackVillainsLocation(){
+        System.out.println("--- SpiderMan - trackVillainsLocation override method running ---");
+
+        String location = "new york";
+        System.out.println("green goblin location detected: " + location);
+        return location;
+    };
+
+
 }

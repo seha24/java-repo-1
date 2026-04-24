@@ -10,6 +10,10 @@ public class MarvelHeroDemo {
     public static void main(String[] args) {
         System.out.println();
 
+        System.out.println(SuperHero.UNIVERSE_NAME);
+
+        System.out.println("------------------------------");
+
         SuperHero ironMan = new IronMan();
         invokeSuperHero(ironMan,'n');
 
