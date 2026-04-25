@@ -2,6 +2,7 @@ package com.seha.marvel.hero.app;
 
 import com.seha.marvel.hero.SuperHero;
 import com.seha.marvel.hero.impl.CaptainAmerica;
+import com.seha.marvel.hero.impl.Developer;
 import com.seha.marvel.hero.impl.IronMan;
 import com.seha.marvel.hero.impl.SpiderMan;
 
@@ -24,6 +25,12 @@ public class MarvelHeroDemo {
         System.out.println("------------------------------");
         SuperHero captainAmerica = new CaptainAmerica();
         invokeSuperHero(captainAmerica,'n');
+
+
+        System.out.println("---------------------------------------------");
+        Developer developer = new Developer();
+        developer.walk();
+
 
     }
 
