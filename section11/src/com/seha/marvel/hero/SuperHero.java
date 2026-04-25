@@ -1,7 +1,7 @@
 package com.seha.marvel.hero;
 
 
-public interface SuperHero extends Person{
+public interface SuperHero extends Person, Hero{
 
     /*public static final*/ String UNIVERSE_NAME = "marvel";
 
@@ -39,6 +39,37 @@ public interface SuperHero extends Person{
     static String commonCharacteristics(){
         return "power over 9000!, never back down";
     }
+
+    //1 ---------------------------- [abstract - abstract]
+    //@Override
+    //void walk();
+
+
+    //2 ---------------------------- [default - abstract]
+
+        //--------------------- first approach
+            //@Override
+            //void walk();
+
+        //--------------------- second approach
+    //      default void walk(){
+    //          //Hero.super.walk();    //we can invoke the super default method
+    //          System.out.println("superhero walking..."); //own business logic
+    //      }
+
+
+    //3 ---------------------------- [default - default]
+        //--------------------- first approach
+            //@Override
+            //void walk();
+
+        //--------------------- second approach
+            default void walk(){
+                Hero.super.walk();      //we can invoke the super default method
+                Person.super.walk();    //we can invoke the super default method
+                //System.out.println("superhero walking...");   //------ third approach, our own business logic
+            }
+
 
 
 }
