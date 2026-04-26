@@ -17,10 +17,8 @@ public class FileReaderWithBFR {
             System.out.println(line);
         }
 
-
         bufferedReader.close();
     }
-
 
 }
 
