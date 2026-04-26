@@ -41,5 +41,4 @@ public class PrimeNumberChecker {
         return true;
     }
 
-
 }
