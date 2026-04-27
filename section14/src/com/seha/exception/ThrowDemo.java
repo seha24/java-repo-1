@@ -1,5 +1,6 @@
 package com.seha.exception;
 
+import java.io.FileNotFoundException;
 import java.util.Scanner;
 
 public class ThrowDemo {
@@ -18,6 +19,8 @@ public class ThrowDemo {
 
         if (denominatorValue.equals("0")){
             throw new ArithmeticException("division by zero!");
+            //throw new FileNotFoundException("file not found!");
+
         }
 
         double var1 = division.divide(numeratorValue, denominatorValue);
