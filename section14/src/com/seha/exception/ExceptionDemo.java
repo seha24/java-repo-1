@@ -11,34 +11,26 @@ public class ExceptionDemo {
 
     public static void main(String[] args) {
 
-        boolean notValid = true;
-
-        while (notValid){
-            try {
-                Scanner scanner = new Scanner(System.in);
-
+        Scanner scanner = null;
+        try{
+                scanner = new Scanner(System.in);
                 System.out.print("please enter a number:\t");
                 int number = scanner.nextInt();
-
-                notValid = false;
-
                 System.out.println("number: " + number);
 
-                scanner.close();
-                System.out.println("scanner closed!");
-
-            //} catch (InputMismatchException e) {
-            } catch (Exception e) {
+        } catch (InputMismatchException e) {
+            //} catch (Exception e) {
                 //System.out.println(e.getCause());
                 //System.out.println(e.getStackTrace());
                 //e.printStackTrace();
 
                 //System.out.println("please try again - provide numeric input only");
                 logger.severe("please try again - provide numeric input only");
+        } finally {
+            if (scanner != null){
+                scanner.close();
             }
-
+            System.out.println("finally block executed!");
         }
-
     }
-
 }
