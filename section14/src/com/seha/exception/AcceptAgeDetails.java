@@ -19,10 +19,6 @@ public class AcceptAgeDetails {
 
         System.out.print("age is:\t" + age);
 
-
-
-
     }
-
 
 }
