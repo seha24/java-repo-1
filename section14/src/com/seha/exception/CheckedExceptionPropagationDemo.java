@@ -16,7 +16,7 @@ public class CheckedExceptionPropagationDemo {
             method2();
         } catch (NullPointerException | FileNotFoundException e) {
             System.out.println(e.getMessage());
-        } 
+        }
 
     }
 
@@ -25,7 +25,7 @@ public class CheckedExceptionPropagationDemo {
     static private void method4() throws FileNotFoundException{method5();}
 
     static private void method5() throws FileNotFoundException{
-        throw new FileNotFoundException("file not found!");
+        throw new FileNotFoundException("file not found!"); //checked exception
     }
 
 }

@@ -25,7 +25,7 @@ public class ExceptionPropagationDemo {
     static private void method4(){method5();}
 
     static private void method5(){
-        throw new NullPointerException("NullPointerException occured!");
+        throw new NullPointerException("NullPointerException occured!"); //unchecked exception
     }
 
 }
