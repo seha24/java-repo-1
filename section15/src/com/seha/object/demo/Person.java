@@ -1,0 +1,82 @@
+package com.seha.object.demo;
+
+import java.util.Objects;
+
+public class Person {
+
+    private String name;
+    private int age;
+    private char gender;
+    private int cin;
+
+    public Person() {
+
+    }
+
+    public Person(String name, int age, char gender, int cin) {
+        this.name = name;
+        this.age = age;
+        this.gender = gender;
+        this.cin = cin;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public char getGender() {
+        return gender;
+    }
+
+    public void setGender(char gender) {
+        this.gender = gender;
+    }
+
+    public int getCin() {
+        return cin;
+    }
+
+    public void setCin(int cin) {
+        this.cin = cin;
+    }
+
+    @Override
+    public int hashCode(){
+        return Objects.hash(name,age,gender,cin);
+    }
+
+
+    @Override
+    public boolean equals(Object obj){
+        Person person = (Person) obj;
+
+        if (this == obj){
+            return true;
+
+        } else if ((obj == null) || (this.getClass() != obj.getClass())) {
+            return false;
+
+        } else return (
+                //(this.name).equals(person.getName()))
+                Objects.equals(name, person.getName())
+                //&& (this.age == person.getAge())
+                && (age == person.getAge())
+                //&& (this.gender == person.getGender())
+                && (gender == person.getGender())
+                //&& (this.cin == person.getCin());
+                && (cin == person.getCin())
+        );
+    }
+}
