@@ -24,7 +24,7 @@ public class StringDemo {
         System.out.println("same memory address:\t" + (str1 == str2));
 
         System.out.println();
-        System.out.println("--------------- same hashcode, same objects ----------------");
+        System.out.println("--------------- same hashcode, same object ----------------");
         System.out.println("same content:\t\t\t" + str1.equals(str3));
         System.out.println("same memory address:\t" + (str1 == str3));
 

@@ -2,7 +2,7 @@ package com.seha.object.demo;
 
 import java.util.Objects;
 
-public class Person {
+public class Person implements Cloneable{
 
     private String name;
     private int age;
@@ -103,6 +103,11 @@ public class Person {
     @Override
     protected void finalize() throws Throwable {
         System.out.println("object is being destroyed...");
+    }
+
+    @Override
+    public Object clone() throws CloneNotSupportedException {
+        return  super.clone();
     }
 
 
