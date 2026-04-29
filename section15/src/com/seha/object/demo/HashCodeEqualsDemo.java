@@ -26,7 +26,6 @@ public class HashCodeEqualsDemo {
         System.out.println(person1);
         System.out.println(person2);
 
-
     }
 
 }

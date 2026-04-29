@@ -80,16 +80,6 @@ public class Person {
         );
     }
 
-//    @Override
-//    public String toString() {
-//        return "name:\t" + name +"\n"
-//                + "age:\t" + age +"\n"
-//                + "gender:\t" + gender +"\n"
-//                + "cin:\t" + cin +"\n"
-//        ;
-//    }
-
-
     @Override
     public String toString() {
         /*
@@ -105,6 +95,15 @@ public class Person {
                 ", age=" + age +
                 ", gender=" + gender +
                 ", cin=" + cin +
-                '}';
+                '}'
+        ;
+
     }
+
+    @Override
+    protected void finalize() throws Throwable {
+        System.out.println("object is being destroyed...");
+    }
+
+
 }
