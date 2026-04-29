@@ -22,9 +22,11 @@ public class HashCodeEqualsDemo {
         System.out.println(person1.equals(person2));
         System.out.println(person1.equals(person3));
 
+        System.out.println("-------------------------------");
+        System.out.println(person1);
+        System.out.println(person2);
 
 
     }
-
 
 }

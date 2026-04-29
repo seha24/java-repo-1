@@ -79,4 +79,32 @@ public class Person {
                 && (cin == person.getCin())
         );
     }
+
+//    @Override
+//    public String toString() {
+//        return "name:\t" + name +"\n"
+//                + "age:\t" + age +"\n"
+//                + "gender:\t" + gender +"\n"
+//                + "cin:\t" + cin +"\n"
+//        ;
+//    }
+
+
+    @Override
+    public String toString() {
+        /*
+        return "name:\t" + name +"\n"
+                + "age:\t" + age +"\n"
+                + "gender:\t" + gender +"\n"
+                + "cin:\t" + cin +"\n"
+        ;
+        */
+
+        return "Person{" +
+                "name='" + name + '\'' +
+                ", age=" + age +
+                ", gender=" + gender +
+                ", cin=" + cin +
+                '}';
+    }
 }
