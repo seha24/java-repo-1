@@ -28,8 +28,6 @@ public class AutoboxingUnboxingDemo {
         int var5 = integer3;
         System.out.println(var5);
 
-
-
     }
 
 }
