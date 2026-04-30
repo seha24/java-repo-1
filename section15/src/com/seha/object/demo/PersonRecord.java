@@ -11,5 +11,4 @@ public record PersonRecord(String name, String occupation) {
         }
     }
 
-
 }

@@ -21,7 +21,11 @@ public class RecordDemo {
         //System.out.println(aClass.getRecordComponents());
         RecordComponent[] recordComponentsArray = aClass.getRecordComponents();
 
-        for( RecordComponent recordComponent : recordComponentsArray){
+//        for( RecordComponent recordComponent : recordComponentsArray){
+//            System.out.println(recordComponent);
+//        }
+
+        for( var recordComponent : recordComponentsArray){
             System.out.println(recordComponent);
         }
 
