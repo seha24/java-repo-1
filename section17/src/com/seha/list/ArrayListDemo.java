@@ -45,22 +45,18 @@ public class ArrayListDemo {
         System.out.println(countryNames1.getFirst());
         System.out.println(countryNames1.getLast());
 
-
         System.out.println("---------------------------------------------------------");
         //var reversedCountryNames1  = countryNames1.reversed();
         List<String> reversedCountryNames1  = countryNames1.reversed();
         System.out.println("original\t" + countryNames1);
         System.out.println("reversed\t" + reversedCountryNames1);
 
-
         System.out.println("---------------------------------------------------------");
         countryNames1.clear();
+        reversedCountryNames1.clear();
         System.out.println(countryNames1);
-
-
-
+        System.out.println(reversedCountryNames1);
 
     }
-
 
 }
