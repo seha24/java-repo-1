@@ -57,10 +57,9 @@ public class SortingDemo {
         System.out.println(countryNames2);
 
         System.out.println("-------------------------------------");
-        Collections.sort(countryNames2, new LastCharComparator());
-        //countryNames2.sort(new LastCharComparator());
+        //Collections.sort(countryNames2, new LastCharComparator());
+        countryNames2.sort(new LastCharComparator());
         System.out.println(countryNames2);
-
 
     }
 
