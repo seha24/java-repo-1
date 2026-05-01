@@ -14,12 +14,11 @@ public class StudentSortingDemo {
         System.out.println(students1);
         System.out.println("----------------------------------------");
         Collections.sort(students1);
+
         System.out.println(students1);
 
 
         System.out.println("------------------------------------------------------------------------------------");
-
-
         var students2 = new ArrayList<Student>();
         students2.add(new Student("Hange",123246,18)); students2.add(new Student("Mikasa",25589643,20));
         students2.add(new Student("Annie",1239875,18)); students2.add(new Student("Sasha",123245,11));
@@ -43,9 +42,6 @@ public class StudentSortingDemo {
         //students3.sort(new StudentMarkComparator());
 
         System.out.println(students3);
-
-
-
 
     }
 
