@@ -32,11 +32,6 @@ public class ArrayListIteratorDemo {
 
         System.out.println(countryNames1);
 
-
-
-
-
     }
-
 
 }
