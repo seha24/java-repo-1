@@ -31,5 +31,4 @@ public class LowerBoundWildCardDemo {
         System.out.println(list);
     }
 
-
 }
