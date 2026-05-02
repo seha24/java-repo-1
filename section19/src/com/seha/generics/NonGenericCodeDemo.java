@@ -13,12 +13,6 @@ public class NonGenericCodeDemo {
         System.out.println(string1);
         System.out.println(integer1);
 
-
-
-
-
-
     }
-
 
 }
