@@ -11,6 +11,7 @@ public class WithoutGenericsDemo {
         list1.add(10);
         list1.add('A');
         list1.add(false);
+        list1.add(2.2);
 
         String obj1 = (String) list1.get(0);
         System.out.println(obj1.toUpperCase());
@@ -80,7 +81,7 @@ public class WithoutGenericsDemo {
         list2.add("'A'");
         list2.add("false");
 
-        String obj2 = (String) list2.get(0);
+        String obj2 = list2.get(0);
         System.out.println(obj2.toUpperCase());
 
         System.out.println("----------------");
@@ -95,8 +96,6 @@ public class WithoutGenericsDemo {
         String strBoolean = list2.get(3);
         System.out.println(strBoolean);
 
-
     }
-
 
 }
