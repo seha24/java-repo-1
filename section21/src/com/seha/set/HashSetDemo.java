@@ -16,8 +16,12 @@ public class HashSetDemo {
         System.out.println(countriesNames1.size());
         System.out.println(countriesNames1);
 
+        System.out.println("----------------------------");
+        System.out.println(countriesNames1.contains("Canada"));
+        System.out.println(countriesNames1.contains("Ireland"));
 
+        System.out.println("is removed:\t" + countriesNames1.remove("Canada"));
+        System.out.println(countriesNames1);
 
     }
-
 }
