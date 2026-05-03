@@ -15,11 +15,9 @@ public class TreeMapDemo {
         numbers1.put(11,"London");numbers1.put(8,"Buenos Aires");numbers1.put(12,"New Mexico");
         numbers1.put(17,"New Delhi");numbers1.put(13,"Tokyo");numbers1.put(20,"Sydney");
 
-        for (Map.Entry<Integer,String> number : numbers1.entrySet()) {
-            System.out.println(number.getKey() + ":\t\t" + number.getValue());
+        for (Map.Entry<Integer,String> entry : numbers1.entrySet()) {
+            System.out.println(entry.getKey() + ":\t\t" + entry.getValue());
         }
-
-
 
     }
 
