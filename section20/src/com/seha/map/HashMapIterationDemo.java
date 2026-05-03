@@ -1,9 +1,6 @@
 package com.seha.map;
 
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.Map;
-import java.util.Set;
+import java.util.*;
 
 public class HashMapIterationDemo {
 
@@ -28,6 +25,17 @@ public class HashMapIterationDemo {
         countryMap2.put("England","London");
 
         approach2(countryMap2);
+
+
+        System.out.println("----------------------------------------------");
+        var countryMap3 = new HashMap<String,String>();
+
+        countryMap3.put("Spain","Madrid");
+        countryMap3.put("France","Paris");
+        countryMap3.put("Germany","Berlin");
+        countryMap3.put("England","London");
+
+        approach3(countryMap3);
 
 
     }
@@ -70,6 +78,16 @@ public class HashMapIterationDemo {
 
         for (Map.Entry<String,String> entry : entries) {
             System.out.println(entry.getKey() + "\t:\t" + entry.getValue());
+        }
+
+    }
+
+    
+    public static void approach3(HashMap<String,String> countryMap){
+        Collection<String> values = countryMap.values();
+
+        for (String value: values) {
+            System.out.println(value);
         }
 
     }
