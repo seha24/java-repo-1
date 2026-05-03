@@ -82,7 +82,7 @@ public class HashMapIterationDemo {
 
     }
 
-    
+
     public static void approach3(HashMap<String,String> countryMap){
         Collection<String> values = countryMap.values();
 
