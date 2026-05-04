@@ -42,7 +42,7 @@ public class TreeSetDemo {
 
         System.out.println("---------------------------------------");
         System.out.println("reversed:\t" + treeSet1.reversed());
-        
+
     }
 
 }
