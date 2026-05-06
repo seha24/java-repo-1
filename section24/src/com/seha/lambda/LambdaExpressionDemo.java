@@ -26,8 +26,6 @@ public class LambdaExpressionDemo {
         System.out.println(division.operation(5,4));
 
 
-
-
     }
 
 
