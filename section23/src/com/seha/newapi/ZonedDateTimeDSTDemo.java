@@ -38,7 +38,7 @@ public class ZonedDateTimeDSTDemo {
         System.out.println("Departure (PST):\t" + departure2);
         System.out.println("Arrival (EST):\t\t" + arrival2);
 
-        
+
         /*
         Departure (PST):	2024-02-09T22:00-08:00[America/Los_Angeles]
         Arrival (EST):		2024-02-10T05:00-05:00[America/New_York]
@@ -47,13 +47,5 @@ public class ZonedDateTimeDSTDemo {
         Arrival (EST):		2024-03-10T06:00-04:00[America/New_York]
         * */
 
-
-
-
-
-
-
-
     }
-
 }
