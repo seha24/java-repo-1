@@ -28,10 +28,6 @@ public class ZoneDateTimeDemo {
         System.out.println(zonedDateTime3);
         System.out.println(zonedDateTime4);
 
-
-
-
     }
-
 
 }
