@@ -10,7 +10,6 @@ public class OffsetTimeDemo {
         OffsetTime offsetTime1 = OffsetTime.of(16,35,22,
                 0, ZoneOffset.ofHours(8));
 
-
         System.out.println(offsetTime1);
 
         int hour1 = offsetTime1.getHour();
