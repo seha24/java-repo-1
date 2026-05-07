@@ -13,7 +13,7 @@ public class FunctionDemo {
         System.out.println(getStrLength1.apply("hello there!"));
         System.out.println("--------------");
         Function<String,String> sameValue1 = Function.identity();
-        String str1 = sameValue1.apply("same");
+        String str1 = sameValue1.apply("General Kenobi!");
         System.out.println(str1);
 
         System.out.println("---------------------------------------");
@@ -23,7 +23,6 @@ public class FunctionDemo {
         //chaining
         System.out.println(doubleValue1.andThen(addThree1).apply(25)); //53 = 25*2+3
         System.out.println(doubleValue1.compose(addThree1).apply(25)); //56 = (25+3)*2
-
 
 
     }
