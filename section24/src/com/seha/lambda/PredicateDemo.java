@@ -82,6 +82,9 @@ public class PredicateDemo {
         List<Integer> isEvAndGrThan50List1 = list1.stream().filter(isEven2.and(isGreaterThan50)).collect(Collectors.toList());
         System.out.println(isEvAndGrThan50List1);
 
+        List<Integer> isEvenList2 = list1.stream().filter(number -> number % 2 == 0).collect(Collectors.toList());
+        System.out.println(isEvenList2);
+
     }
 
 }
