@@ -53,10 +53,5 @@ public class LexicalScope {
         };
         printer5.print(input5);
 
-
-
-
-
     }
-
 }
