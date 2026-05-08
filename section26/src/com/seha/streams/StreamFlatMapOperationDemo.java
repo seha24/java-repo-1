@@ -25,6 +25,7 @@ public class StreamFlatMapOperationDemo {
         //List<String> list1 = receivedStream2.flatMap(Arrays::stream).collect(Collectors.toList());
         //System.out.println(list1);
 
+
         System.out.println("\n");
         System.out.println("-----------------------------------------------------------");
 
@@ -44,10 +45,6 @@ public class StreamFlatMapOperationDemo {
         List<String> listOfString1 =  persons2.stream().flatMap(person -> person.getPhoneNumbers().stream()).collect(Collectors.toList());
         System.out.println(listOfString1);
 
-
-
-
     }
-
 
 }
