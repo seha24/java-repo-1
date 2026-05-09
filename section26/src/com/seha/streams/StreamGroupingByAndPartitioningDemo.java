@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
-public class StreamGroupingByDemo {
+public class StreamGroupingByAndPartitioningDemo {
 
     public static void main(String[] args) {
 
