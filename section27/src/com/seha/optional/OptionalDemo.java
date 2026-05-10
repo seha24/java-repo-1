@@ -15,18 +15,32 @@ public class OptionalDemo {
         }
 
         System.out.println("------------------------------");
-        Optional<String> string2 =  greetings2();
-        if (string2.isPresent()) {
-            System.out.println(string2.get().toUpperCase());
+        Optional<String> stringOptional1 =  greetings2();
+        if (stringOptional1.isPresent()) {
+            System.out.println(stringOptional1.get().toUpperCase());
         }
 
-        if (string2.isEmpty()) {
+        if (stringOptional1.isEmpty()) {
             System.out.println("--2-- null");
         }
 
         System.out.println("------------------------------");
-        Optional<String> string3 =  greetings3();
-        string3.ifPresent(s -> System.out.println(s.toUpperCase()));
+        Optional<String> stringOptional2 =  greetings3();
+        stringOptional2.ifPresent(s -> System.out.println(s.toUpperCase()));
+        stringOptional2.ifPresentOrElse(s -> System.out.println(s.toUpperCase()), ()-> System.out.println("--3-- null"));
+
+
+        System.out.println("------------------------------");
+        Optional<String> stringOptional3 =  greetings3();
+        String string2 = stringOptional3.orElse("--4-- null");
+        System.out.println(string2.toUpperCase());
+
+
+        System.out.println("------------------------------");
+        Optional<String> stringOptional4 =  greetings3();
+        //String string3 = stringOptional4.orElseGet(()-> "--5-- null");
+        String string3 = stringOptional4.orElseGet(OptionalDemo::returnNull);
+        System.out.println(string3.toUpperCase());
 
     }
 
@@ -53,6 +67,11 @@ public class OptionalDemo {
         }
 
         return Optional.ofNullable(str1);
+    }
+
+
+    private static String returnNull(){
+        return "--5-- null";
     }
 
 }
