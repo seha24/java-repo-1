@@ -1,5 +1,6 @@
 package com.seha.optional;
 
+import java.util.NoSuchElementException;
 import java.util.Optional;
 import java.util.Random;
 
@@ -41,6 +42,47 @@ public class OptionalDemo {
         //String string3 = stringOptional4.orElseGet(()-> "--5-- null");
         String string3 = stringOptional4.orElseGet(OptionalDemo::returnNull);
         System.out.println(string3.toUpperCase());
+
+
+        System.out.println("------------------------------");
+        Optional<String> stringOptional5 =  greetings3();
+
+        String string4 = "";
+        try{
+            string4 = stringOptional5.orElseThrow();
+        } catch (NoSuchElementException e) {
+            System.out.println(e.getMessage());
+            string4 = "--6-- null";
+        } finally {
+            System.out.println(string4.toUpperCase());
+        }
+
+
+        System.out.println("------------------------------");
+        Optional<String> stringOptional6 =  greetings3();
+
+        String string5 = "";
+        try{
+            string5 = stringOptional6.orElseThrow(()-> new IllegalStateException("--7-- null"));
+        } catch (IllegalStateException e) {
+            System.out.println(e.getMessage());
+
+        } finally {
+            System.out.println(string5.toUpperCase());
+        }
+
+
+        System.out.println("------------------------------");
+        Optional<String> stringOptional7 =  greetings3();
+        Optional<String> stringOptional8 = stringOptional7.map(str -> str.toUpperCase());
+        System.out.println(stringOptional8);
+        //System.out.println(stringOptional8.get());
+
+
+        System.out.println("------------------------------");
+        Optional<String> stringOptional9 =  greetings3();
+        Optional<String> stringOptional10 = stringOptional9.filter(value -> value.length() > 5);
+        System.out.println(stringOptional10);
 
     }
 
